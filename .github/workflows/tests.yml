@@ -19,7 +19,7 @@ jobs:
     name: Code format
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Install clang-format 18
         run: pip install "clang-format==18.1.8"
       - name: Check formatting
